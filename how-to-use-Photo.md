@@ -8,6 +8,7 @@
 
 
 *Delete
+
 <img width="466" alt="스크린샷 2023-05-22 오후 8 52 36" src="https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/6be59fb9-8681-4a17-9e96-42dbd6705eaa">
 
 
@@ -17,6 +18,7 @@
 
 
 *연도를 입력하면 월별 총 지출을 알려줌
+
 <img width="378" alt="스크린샷 2023-05-22 오후 8 55 46" src="https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/53cce7e0-af17-4766-ada2-c9c6a32f4915">
 
 
