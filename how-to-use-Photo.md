@@ -52,4 +52,12 @@
 <br>
 <img width="337" alt="스크린샷 2023-05-22 오후 9 02 33" src="https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/a5a4ff19-6d92-40d2-be17-a550b3d3ae78">
 
+*USD로 확인하기
+<br>
+
+![KakaoTalk_Photo_2023-05-22-21-26-05](https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/1b854f2b-feb4-40c5-8232-f335c267386b)
+
+*
+
+
 
