@@ -5,7 +5,7 @@
 
 
 
-*update
+*Update
 <img width="495" alt="스크린샷 2023-05-22 오후 8 51 32" src="https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/632bec6a-69d7-4d41-8ac0-27bc4f7cd96a">
 
 
