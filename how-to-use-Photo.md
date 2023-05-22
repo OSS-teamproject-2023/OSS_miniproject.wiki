@@ -57,7 +57,9 @@
 
 ![KakaoTalk_Photo_2023-05-22-21-26-05](https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/1b854f2b-feb4-40c5-8232-f335c267386b)
 
-*
+*카테고리별 가장 많은 지출 별 보여주기
+<br>
 
+![KakaoTalk_Photo_2023-05-22-21-26-05](https://github.com/OSS-teamproject-2023/OSS_miniproject/assets/118494774/453d8239-0507-4621-877a-a25ab269e995)
 
 
